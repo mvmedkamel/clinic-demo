@@ -89,4 +89,4 @@ function priceOf(k) {
   return s.price + " جنيه";
 }
 /* قناة المزامنة بين المحادثة وشاشة الاستقبال (خدمة مجانية عامة للنسخة التجريبية) */
-const SYNC_TOPIC = "nakheel-demo-7k3m9q";
+const SYNC_TOPIC = "nakheel-clinic-9f2x7c4m";
